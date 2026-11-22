@@ -1,6 +1,7 @@
 primary_promotion_id,venue_id,venue,events_held,attendance_known,attendance_total,attendance_mean,attendance_median,attendance_known_rate
 ajpw,korakuen,後楽園ホール,17,15,18562,1237.4666666666667,1276.0,0.8823529411764706
 ajpw,shinkiba_1st,新木場1stRING,12,7,2341,334.42857142857144,339.0,0.5833333333333334
+ajpw,unclassified_03dbb55e8bdd8e59196bfd5d4eec3b72,周南市新南陽ふれあいセンター,1,1,480,480.0,480.0,1.0
 ajpw,unclassified_07b9ae417c02ad9803324e012248dbb6,エスフォルタアリーナ八王子 メインアリーナ,1,1,1870,1870.0,1870.0,1.0
 ajpw,unclassified_0e08751c9eb3d257fd0a0c723baf6a1a,アリーナ立川立飛,1,1,1750,1750.0,1750.0,1.0
 ajpw,unclassified_0ffc64ce31d8ef8fc1feb93819bd11ef,ところざわサクラタウン ジャパンパビリオン,1,1,573,573.0,573.0,1.0
@@ -46,7 +47,7 @@ ajpw,unclassified_ff71fe4f16c6d213d1cdddb7a1681007,よつ葉アリーナ十勝 �
 ajpw,unclassified_ff83297efb3da03d475f62fb0922dde7,ウインドヒルくしろスーパーアリーナ サブアリーナ,1,1,466,466.0,466.0,1.0
 njpw,korakuen,後楽園ホール,33,29,38905,1341.551724137931,1462.0,0.8787878787878788
 njpw,shinkiba_1st,新木場1stRING,1,1,268,268.0,268.0,1.0
-njpw,unclassified_0574183635f272dd2bd21adee35384b7,神奈川・藤沢市秩父宮記念体育館,1,1,1542,1542.0,1542.0,1.0
+njpw,unclassified_0574183635f272dd2bd21adee35384b7,神奈川・藤沢市秩父宮記念体育館,2,2,2769,1384.5,1384.5,1.0
 njpw,unclassified_1206814e38b95ca997ab4c83c425a9f4,埼玉・熊谷市立市民体育館,2,2,2205,1102.5,1102.5,1.0
 njpw,unclassified_139bd05b9972d45c325989ca866bfc43,静岡・ツインメッセ静岡　南館,1,1,856,856.0,856.0,1.0
 njpw,unclassified_166074036625ce5cf716a9182ff86b75,福岡・福岡国際センター,3,3,10844,3614.6666666666665,2903.0,1.0
@@ -197,7 +198,7 @@ noah,unclassified_309cb21c9e671a3d0da37b50a3c42700,松山市総合コミュニ�
 noah,unclassified_3134552433c38fc2f35ca7ecdcb01a38,米子コンベンションセンター BIG SHIP,1,1,440,440.0,440.0,1.0
 noah,unclassified_3275acf7154c1ecf2758a843c3da40ca,神奈川・横浜武道館,7,7,7739,1105.5714285714287,977.0,1.0
 noah,unclassified_32df633fa04cb84dfc8475512b9569fa,すぽわーる伊佐沼(川越市),1,1,240,240.0,240.0,1.0
-noah,unclassified_32e8cc4363bd0a54f3d66ed5cb146c83,山形・山形ビッグウイング,3,2,563,281.5,281.5,0.6666666666666666
+noah,unclassified_32e8cc4363bd0a54f3d66ed5cb146c83,山形・山形ビッグウイング,3,3,906,302.0,315.0,1.0
 noah,unclassified_341d7d054bd57666c4662bbee8612dfc,青森市はまなす会館,1,0,,,,0.0
 noah,unclassified_3749576b7fcb2e7c418dea2179e652e5,大田区総合体育館,1,1,924,924.0,924.0,1.0
 noah,unclassified_37abe024f8d773fc8301b7846eb2e319,宮城・仙台PIT,6,6,2080,346.6666666666667,354.0,1.0
@@ -302,6 +303,7 @@ noah,unclassified_b8679d8db3b3328b26508b9fc05be26f,エディオンアリーナ�
 noah,unclassified_bc3e466f10b3a79e24f06b35f4a5d4bd,埼玉・春日部ふれあいキューブ,5,5,2084,416.8,411.0,1.0
 noah,unclassified_bcbbdc1834092ce740fb9419cc516e9b,大分イベントホール,1,1,343,343.0,343.0,1.0
 noah,unclassified_bfea41a2b3b125dfe69a91ffe708015f,千葉・幕張メッセ ホール6,1,1,366,366.0,366.0,1.0
+noah,unclassified_c099d66645d101b87b04d0c7ea5eb674,鹿角市記念スポーツセンター,1,0,,,,0.0
 noah,unclassified_c1b2f67c68c11b04cd081825186d945b,新百合ヶ丘トウェンティワンホール,1,1,239,239.0,239.0,1.0
 noah,unclassified_c40f076a5e1e234b63129afa13360067,山形国際交流プラザ(山形ビッグウイング展示場2),2,2,614,307.0,307.0,1.0
 noah,unclassified_ca0dba03b482453c14fd6e8aa6c0a233,神奈川・横浜ラジアントホール,29,29,7453,257.0,266.0,1.0
