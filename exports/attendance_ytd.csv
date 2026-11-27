@@ -1,6 +1,6 @@
 primary_promotion_id,year,cutoff,events_held,attendance_known,attendance_total,previous_events_held,previous_attendance_known,previous_attendance_total,attendance_yoy
 ajpw,2025,2025-12-31,80,68,61478,0,0,,
-ajpw,2026,2026-11-25,14,12,6828,73,61,54358,-0.8743883145075242
+ajpw,2026,2026-11-26,15,13,7249,73,61,54358,-0.8666433643621914
 njpw,2025,2025-12-22,153,149,275272,0,0,,
 njpw,2026,2026-11-25,16,16,18259,137,133,253495,-0.9279709658967632
 noah,2019,2019-12-27,103,98,57807,0,0,,
