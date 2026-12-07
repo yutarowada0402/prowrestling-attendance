@@ -1,5 +1,5 @@
 primary_promotion_id,venue_id,venue,events_held,attendance_known,attendance_total,attendance_mean,attendance_median,attendance_known_rate
-ajpw,korakuen,後楽園ホール,17,15,18562,1237.4666666666667,1276.0,0.8823529411764706
+ajpw,korakuen,後楽園ホール,18,16,20075,1254.6875,1291.5,0.8888888888888888
 ajpw,shinkiba_1st,新木場1stRING,12,7,2341,334.42857142857144,339.0,0.5833333333333334
 ajpw,unclassified_03dbb55e8bdd8e59196bfd5d4eec3b72,周南市新南陽ふれあいセンター,1,1,480,480.0,480.0,1.0
 ajpw,unclassified_07b9ae417c02ad9803324e012248dbb6,エスフォルタアリーナ八王子 メインアリーナ,1,1,1870,1870.0,1870.0,1.0
@@ -60,6 +60,7 @@ njpw,unclassified_180e91baad53d1972b7491037d9fa946,茨城・古河市イーエ�
 njpw,unclassified_19e8eb86d84ea4047597f037df570f2f,群馬・Gメッセ群馬,2,2,2895,1447.5,1447.5,1.0
 njpw,unclassified_1ad70b86dfc32fab36bb182579286a31,熊本・グランメッセ熊本,2,2,3834,1917.0,1917.0,1.0
 njpw,unclassified_1e0afc58ebe1b519b69d293228eb1948,岡山・ジップアリーナ岡山 ,1,1,1312,1312.0,1312.0,1.0
+njpw,unclassified_1fd59c8d166f37371949cbd357badecf,山口・岩国市総合体育館,1,1,720,720.0,720.0,1.0
 njpw,unclassified_2339ff120029e8ff83d886a44319d1f0,東京・エスフォルタアリーナ八王子,1,1,1231,1231.0,1231.0,1.0
 njpw,unclassified_27c15a3b46eef4fd4c1639e6d5b71c4a,岡山・赤磐市山陽ふれあい公園総合体育館,1,1,861,861.0,861.0,1.0
 njpw,unclassified_2a1edef192b15bfbd9a2582e8ba2469e,福岡・飯塚市総合体育館,1,1,1305,1305.0,1305.0,1.0
@@ -156,7 +157,7 @@ noah,budokan,日本武道館,4,4,17082,4270.5,4389.5,1.0
 noah,culttz,カルッツかわさき,4,3,3102,1034.0,825.0,0.75
 noah,edion_second,エディオンアリーナ大阪 第2競技場,8,8,4598,574.75,497.0,1.0
 noah,gmesse_main,Gメッセ群馬メインホール,1,1,390,390.0,390.0,1.0
-noah,korakuen,後楽園ホール,138,113,106929,946.2743362831858,926.0,0.8188405797101449
+noah,korakuen,後楽園ホール,138,114,108218,949.280701754386,930.5,0.8260869565217391
 noah,shimada_sub,島田市総合スポーツセンター サブアリーナ,2,2,590,295.0,295.0,1.0
 noah,shinkiba_1st,新木場1stRING,13,6,1620,270.0,252.0,0.46153846153846156
 noah,unclassified_002f6cbbfcb3aeb3d7c2c7a00da506fe,愛知・ドルフィンズアリーナ(愛知県体育館),1,1,1788,1788.0,1788.0,1.0
