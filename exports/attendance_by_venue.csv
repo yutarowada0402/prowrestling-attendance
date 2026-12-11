@@ -126,6 +126,7 @@ njpw,unclassified_b02d4e10426160190cf9d729ded4e584,愛媛・宇和島市総合�
 njpw,unclassified_b0e0f327229b5e7d8979ae55d6429b4c,静岡・キラメッセぬまづ,1,1,668,668.0,668.0,1.0
 njpw,unclassified_b1251352a8e17e2e55b0b978fda34498,青森・八戸市東体育館,1,1,1006,1006.0,1006.0,1.0
 njpw,unclassified_b4f019acb19ce9dad4d4e61cdc082a21,愛知・愛知県武道館,1,1,1591,1591.0,1591.0,1.0
+njpw,unclassified_b5f50b67bc403165f6e775b79562f6f3,宮崎・都城市早水公園体育文化センター,1,1,924,924.0,924.0,1.0
 njpw,unclassified_b9fe703deadc7bd6646b7be0ca5b98ef,新潟・サン・ビレッジしばた,1,1,1001,1001.0,1001.0,1.0
 njpw,unclassified_bb9a1b35565d97a3141e19011e3cbaca,岐阜・岐阜メモリアルセンター ふれ愛ドーム（第２体育館）,1,1,921,921.0,921.0,1.0
 njpw,unclassified_bbe039a1a546cc98f3b3903eb0068c3c,宮城・岩沼市総合体育館（ビッグアリーナ）,1,1,1369,1369.0,1369.0,1.0
@@ -138,7 +139,7 @@ njpw,unclassified_cf83394fa5d1919fa7e0eb139236071d,北海道・日本工学院�
 njpw,unclassified_d046b85a0f032013c08c36ee161d156c,福岡・福岡市民体育館,1,1,1240,1240.0,1240.0,1.0
 njpw,unclassified_dbb018135586e935e4adbca21762a951,青森・青森県武道館,2,1,1105,1105.0,1105.0,0.5
 njpw,unclassified_dbc8c38610fab906c11b441bcba5adb0,新潟・リージョンプラザ上越,1,1,1027,1027.0,1027.0,1.0
-njpw,unclassified_dd2034173bd8ba41d48d711230cbc7a5,鹿児島・Fアリーナいちき串木野（いちき串木野市総合体育館）,1,1,1205,1205.0,1205.0,1.0
+njpw,unclassified_dd2034173bd8ba41d48d711230cbc7a5,鹿児島・Fアリーナいちき串木野（いちき串木野市総合体育館）,2,1,1205,1205.0,1205.0,0.5
 njpw,unclassified_df38f0c9dc482913e4bcbd69d3838518,山梨・アイメッセ山梨,3,3,2718,906.0,888.0,1.0
 njpw,unclassified_df49e235fae68eaccf84e26c535050d1,鹿児島・サンアリーナせんだい,1,1,1423,1423.0,1423.0,1.0
 njpw,unclassified_e32ee8e9cfd64d2ed6d0c08749382fa4,大阪・インテックス大阪 5号館,1,1,1142,1142.0,1142.0,1.0
@@ -209,7 +210,7 @@ noah,unclassified_32e8cc4363bd0a54f3d66ed5cb146c83,山形・山形ビッグウ�
 noah,unclassified_341d7d054bd57666c4662bbee8612dfc,青森市はまなす会館,1,0,,,,0.0
 noah,unclassified_3749576b7fcb2e7c418dea2179e652e5,大田区総合体育館,1,1,924,924.0,924.0,1.0
 noah,unclassified_37abe024f8d773fc8301b7846eb2e319,宮城・仙台PIT,6,6,2080,346.6666666666667,354.0,1.0
-noah,unclassified_3a7bee6fce9fb4ea844ec7a900327a7c,鳥取・倉吉体育文化会館,1,0,,,,0.0
+noah,unclassified_3a7bee6fce9fb4ea844ec7a900327a7c,鳥取・倉吉体育文化会館,1,1,489,489.0,489.0,1.0
 noah,unclassified_3aa98fcb1e545e685b6d890459710548,埼玉・さいたまスーパーアリーナ,1,1,4891,4891.0,4891.0,1.0
 noah,unclassified_3cbaeff7fa65a2c386a29de3428403a3,世界館,3,3,511,170.33333333333334,136.0,1.0
 noah,unclassified_3d5710db91dc0bdf3a2fcc3f06b4a963,横浜アリーナ,1,1,8433,8433.0,8433.0,1.0
