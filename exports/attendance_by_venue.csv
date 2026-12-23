@@ -1,6 +1,6 @@
 primary_promotion_id,venue_id,venue,events_held,attendance_known,attendance_total,attendance_mean,attendance_median,attendance_known_rate
 ajpw,korakuen,後楽園ホール,18,16,20075,1254.6875,1291.5,0.8888888888888888
-ajpw,shinkiba_1st,新木場1stRING,12,7,2341,334.42857142857144,339.0,0.5833333333333334
+ajpw,shinkiba_1st,新木場1stRING,13,8,2678,334.75,339.0,0.6153846153846154
 ajpw,unclassified_03dbb55e8bdd8e59196bfd5d4eec3b72,周南市新南陽ふれあいセンター,1,1,480,480.0,480.0,1.0
 ajpw,unclassified_07b9ae417c02ad9803324e012248dbb6,エスフォルタアリーナ八王子 メインアリーナ,1,1,1870,1870.0,1870.0,1.0
 ajpw,unclassified_0e08751c9eb3d257fd0a0c723baf6a1a,アリーナ立川立飛,1,1,1750,1750.0,1750.0,1.0
